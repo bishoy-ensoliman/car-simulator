@@ -1,0 +1,49 @@
+﻿Study Static Analysis:1 started: 18/09/2022, 10:04:41
+Number of configurations: 1
+Default mesh: 2049 elements, 3558 nodes
+The deformation is large compared to the model size. Verify that load and constraint settings are appropriately scaled.
+Solution time 1.3s
+Convergence rate: 99%
+Reached the total number of h refinements 
+Study        Worst Jacobian ratio :  3.19  on element 1539 finished: 18/09/2022, 10:04:43
+Total time 0:00:02
+
+Study Static Analysis:1 started: 18/09/2022, 10:05:21
+Number of configurations: 1
+Default mesh: 2049 elements, 3558 nodes
+The deformation is large compared to the model size. Verify that load and constraint settings are appropriately scaled.
+Solution time 0.5s
+Convergence rate: 100%
+Reached the total number of h refinements 
+Study Static Analysis:1 finished: 18/09/2022, 10:05:22
+Total time 0:00:01
+
+Study Static Analysis:1 started: 18/09/2022, 10:06:56
+Number of configurations: 1
+Default mesh: 2049 elements, 3558 nodes
+The deformation is large compared to the model size. Verify that load and constraint settings are appropriately scaled.
+Solution time 0.7s
+Convergence rate: 100%
+Reached the total number of h refinements 
+Study Static Analysis:1 finished: 18/09/2022, 10:06:57
+Total time 0:00:01
+
+Study Static Analysis:1 started: 18/09/2022, 10:09:01
+Number of configurations: 1
+Default mesh: 2049 elements, 3558 nodes
+The deformation is large compared to the model size. Verify that load and constraint settings are appropriately scaled.
+Solution time 1.6s
+Convergence rate: 100%
+Reached the total number of h refinements 
+Study Static Analysis:1 finished: 18/09/2022, 10:09:03
+Total time 0:00:02
+
+Study Static Analysis:1 started: 18/09/2022, 10:09:32
+Number of configurations: 1
+Default mesh: 2049 elements, 3558 nodes
+Solution time 0.3s
+Convergence rate: 16%
+Reached the total number of h refinements 
+Study Static Analysis:1 finished: 18/09/2022, 10:09:33
+Total time 0:00:01
+
